@@ -1,5 +1,5 @@
 # Ustainability Capstone - Decarbonizing Travel 
-Analysed and cleaned training, testing dataset using different data preprocessing techniques and tools, trained the Random Forest  classifier model using training dataset and predicted whether the trip is High Carbon trip or not using testing dataset.
+Analysed and cleaned training, testing dataset using different data preprocessing techniques and tools, trained the Random Forest  classifier model using training dataset and predicted whether the trip is High Carbon trip or not, using testing dataset.
 # Project Workflow: Step-by-Step  
 # Phase 1: Environment Setup & Data Prep 
 # Phase 2: Data Modeling 
