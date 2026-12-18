@@ -1,6 +1,6 @@
 # Ustainability Capstone - Decarbonizing Travel 
 Analysed and cleaned training, testing dataset using different data preprocessing techniques and tools, trained the Random Forest  classifier model using training dataset and predicted whether the trip is High Carbon trip or not, using testing dataset.
-# Project Workflow: Step-by-Step  
+# Project Workflow: Part 1 - Step-by-Step  
 # Phase 1: Environment Setup & Data Prep 
 # Phase 2: Data Modeling 
 1. Data Pool Integration: Upload the CSV files into a Celonis Data Pool. 
@@ -31,3 +31,10 @@ analysis of why certain process variants occur.
 ●      Sustainability Capstone Outline: Decarbonizing Travel Provides the business case, 
 the "Net Zero by 2030" goal, and the evaluation criteria for your final presentation. 
 ●     <FullName>_Project Use this template to submit your presentation. 
+# Part 2 -  High-Carbon Trip Prediction Challenge
+The objective of this challenge is to develop a binary classification model that predicts
+whether a business trip belongs to the HighCarbon class based on the information avail
+able before the trip is undertaken.
+Participants are encouraged to perform comprehensive exploratory data analysis, en
+gineer informative features, and develop robust machine learning models that generalise
+well to unseen data
